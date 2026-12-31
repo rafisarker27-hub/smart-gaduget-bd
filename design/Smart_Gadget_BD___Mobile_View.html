@@ -1,0 +1,274 @@
+<!DOCTYPE html><html lang="bn"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Gadget BD — Mobile</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b246b2cd9edbf069===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-navy': '#0A2463',
+        'brand-orange': '#F97316',
+        'brand-sky': '#0EA5E9',
+        'success': '#15803D',
+        'warning': '#B45309',
+        'light-primary': '#00103E',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0A2463',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#9D4300',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FD761A',
+        'light-on-secondary-container': '#5C2400',
+        'light-tertiary': '#001724',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#002C42',
+        'light-on-tertiary-container': '#0099D9',
+        'light-error': '#BF0715',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000B',
+        'light-background': '#F8F9FF',
+        'light-on-background': '#0B1C30',
+        'light-surface': '#F8F9FF',
+        'light-surface-dim': '#CBDBF5',
+        'light-surface-bright': '#F8F9FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EFF4FF',
+        'light-surface-container': '#E5EEFF',
+        'light-surface-container-high': '#DCE9FF',
+        'light-surface-container-highest': '#D3E4FE',
+        'light-on-surface': '#0B1C30',
+        'light-surface-variant': '#E1E1EE',
+        'light-on-surface-variant': '#444650',
+        'light-outline': '#757681',
+        'light-outline-variant': '#C5C6D2',
+        'light-inverse-surface': '#213145',
+        'light-inverse-on-surface': '#EAF1FF',
+        'light-inverse-primary': '#B5C4FF',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#B5C4FF',
+        'dark-on-primary': '#142C6A',
+        'dark-primary-container': '#0A2463',
+        'dark-on-primary-container': '#7A8ED2',
+        'dark-secondary': '#FFB690',
+        'dark-on-secondary': '#552100',
+        'dark-secondary-container': '#EC6A06',
+        'dark-on-secondary-container': '#421800',
+        'dark-tertiary': '#89CEFF',
+        'dark-on-tertiary': '#00344D',
+        'dark-tertiary-container': '#002C42',
+        'dark-on-tertiary-container': '#0099D9',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000B',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#031427',
+        'dark-on-background': '#D3E4FE',
+        'dark-surface': '#031427',
+        'dark-surface-dim': '#031427',
+        'dark-surface-bright': '#2A3A4F',
+        'dark-surface-container-lowest': '#000F21',
+        'dark-surface-container-low': '#0B1C30',
+        'dark-surface-container': '#102034',
+        'dark-surface-container-high': '#1B2B3F',
+        'dark-surface-container-highest': '#26364A',
+        'dark-on-surface': '#D3E4FE',
+        'dark-surface-variant': '#444650',
+        'dark-on-surface-variant': '#C5C6D2',
+        'dark-outline': '#8F909B',
+        'dark-outline-variant': '#444650',
+        'dark-inverse-surface': '#D3E4FE',
+        'dark-inverse-on-surface': '#213145',
+        'dark-inverse-primary': '#475B9C',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Alatsi"', 'sans-serif'],
+        'headline': ['"Alatsi"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alatsi&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    body { font-family: 'Instrument Sans', 'Hind Siliguri', sans-serif; }
+  </style>
+</head>
+<body class="min-h-screen bg-light-surface text-light-on-surface font-body flex flex-col pb-20">
+
+  <!-- Mobile Header -->
+  <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant px-4 py-3 flex items-center justify-between gap-3">
+    <img src="https://lh3.googleusercontent.com/aida/ALJJyrB7RVBrRU1naUG-o8q7xhMCYP9lvm_8dCvATjGfNGVRDX81swSd1x25nrKmEK0hjcrVxXnTkczWnQo2drnyMe72qwpwkmzF5mSPZziA4LdGmL_944J-RbZnGqf_QfeSDij0-nu4zjc-GlsDM37m3BYSGtn8GpGWvSO9t-5j1swkOLYY-TM5qThB5_V2AK9uGYSYe1J_3KNVHzWMOVxh0EBhYMcXmjHMoDlVsHoa-2mpSgtlOzRhU3LQI5ct" alt="Smart Gadget BD" class="h-8 w-auto object-contain" data-stitch-original-src="dcc6d0e5dcc5b1e6===../../uploads/smart-gadget-bd-logo-582b3c.png">
+    <div class="flex items-center gap-2">
+      <div class="inline-flex items-center rounded-full bg-light-primary p-0.5">
+        <button type="button" id="btn-lang-bn" onclick="setLang(&#39;bn&#39;)" class="px-2 py-0.5 rounded-full text-label-sm font-label bg-light-secondary text-light-on-secondary">বাংলা</button>
+        <button type="button" id="btn-lang-en" onclick="setLang(&#39;en&#39;)" class="px-2 py-0.5 rounded-full text-label-sm font-label text-light-on-primary">EN</button>
+      </div>
+      <a href="../cart-checkout/CartAndCheckout.html" class="relative inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low border border-light-outline-variant" aria-label="Cart">
+        <span class="material-symbols-outlined text-title-md text-light-primary">shopping_bag</span>
+        <span id="mobile-cart-badge" class="absolute -top-1 -right-1 inline-flex items-center justify-center min-w-4 h-4 px-1 rounded-full bg-light-secondary text-light-on-secondary font-label text-label-sm tabular-nums">2</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="flex-1 flex flex-col gap-5 p-4">
+    <!-- Mobile Searchbar -->
+    <form role="search" action="../catalog/ProductCatalog.html" method="get" class="flex items-center rounded-full border border-light-outline-variant bg-light-surface-container-lowest pl-4 pr-1.5 py-1.5">
+      <input type="search" aria-label="Search gadgets" data-bn-placeholder="পণ্য খুঁজুন..." data-en-placeholder="Search gadgets..." placeholder="পণ্য খুঁজুন..." class="w-full border-0 bg-transparent p-0 text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0">
+      <button type="submit" aria-label="Search" class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-primary text-light-on-primary">
+        <span class="material-symbols-outlined text-title-md">search</span>
+      </button>
+    </form>
+
+    <!-- Mobile Hero Card -->
+    <section class="rounded-lg bg-light-surface-container-low border border-light-outline-variant overflow-hidden">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrBd3bNyaLmtxk44owLHqZUXIGA0mOCrvsaRt3SDp6obCHesrmtVpLe2mD-8hsPBKSjhtjiGum2GLDzCFjGwycwRs-IARDyOdg8q3_gLg75ilElkHRdsrNqqWndz_UdAT46_afqFic-v2bq2a9ZPxoWizy2LEX3_tz-B7s0thbuEEdFJfBr5xe60mGa2VBcMy1wBglaVOgoxKgp9KwhFFk63K2LQvyupll_Wp34Rpl-i0n2TQFE-sVax8Po7zko" alt="Smart Gadget BD" class="w-full h-40 object-cover" data-stitch-original-src="e8ceed680395f4da===../../images/hero_smart_gadgets.jpg">
+      <div class="p-4 flex flex-col gap-2">
+        <span class="self-start px-2.5 py-0.5 rounded-full bg-light-secondary text-light-on-secondary font-label text-label-sm" data-bn="ফ্ল্যাশ অফার" data-en="Flash Offer">ফ্ল্যাশ অফার</span>
+        <h1 class="font-headline text-display-lg-mobile text-light-on-surface" data-bn="স্মার্ট গ্যাজেট, স্মার্ট জীবন" data-en="Smarter Choice, Better Life">স্মার্ট গ্যাজেট, স্মার্ট জীবন</h1>
+        <p class="font-body text-body-md text-light-on-surface-variant" data-bn="ঢাকায় ২৪ ঘণ্টায় ডেলিভারি ও অফিসিয়াল ওয়ারেন্টি।" data-en="24h Dhaka delivery with official warranty.">ঢাকায় ২৪ ঘণ্টায় ডেলিভারি ও অফিসিয়াল ওয়ারেন্টি।</p>
+      </div>
+    </section>
+
+    <!-- Mobile Category Pills -->
+    <section class="flex items-center gap-2 overflow-x-auto pb-1">
+      <a href="../catalog/ProductCatalog.html" class="shrink-0 px-3.5 py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-md" data-bn="সব" data-en="All">সব</a>
+      <a href="../catalog/ProductCatalog.html" class="shrink-0 px-3.5 py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-md text-light-on-surface" data-bn="স্মার্টওয়াচ" data-en="Watches">স্মার্টওয়াচ</a>
+      <a href="../catalog/ProductCatalog.html" class="shrink-0 px-3.5 py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-md text-light-on-surface" data-bn="ইয়ারবাডস" data-en="Earbuds">ইয়ারবাডস</a>
+      <a href="../catalog/ProductCatalog.html" class="shrink-0 px-3.5 py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-md text-light-on-surface" data-bn="পাওয়ার ব্যাংক" data-en="Power">পাওয়ার ব্যাংক</a>
+    </section>
+
+    <!-- Mobile 2-Col Product Grid -->
+    <section class="flex flex-col gap-3">
+      <h2 class="font-headline text-headline-md text-light-on-surface" data-bn="জনপ্রিয় পণ্য" data-en="Popular Gadgets">জনপ্রিয় পণ্য</h2>
+      <div class="grid grid-cols-2 gap-3 items-stretch">
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-3 flex flex-col justify-between gap-2">
+          <div class="flex flex-col gap-2">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAdsa71zDxQ28T3kTyvVVUN03b4YDHucjdOre3Ri6PGDRAvxRZN5dI-xM8wbFf1AKemdU72Tys8qBQfZNGv5KT_P3WYhOyAUMUGlTNR2a8E5LVm6bIOZ6ZQFcQ8Ttfm07hGo1Z9W3TRP-zdODnqtrtjGnPnrLilQjtasepJ_gY5YrJ_pAMd9rslpPGtDTSsGdRmiqNAR6drg_cnTE7ifxLHtDDY5euG9F9JxbCvNJWVEzNTHem-82WueQ" alt="Amazfit GTS 4 Mini" class="w-full aspect-square object-cover rounded-md bg-light-surface-container-low" data-stitch-original-src="ea33e7bd9a84557e===../../images/prod_smartwatch.jpg">
+            <h3 class="font-title text-label-lg text-light-on-surface">Amazfit GTS 4 Mini</h3>
+            <span class="font-title text-title-md text-light-primary tabular-nums">৳ 8,490</span>
+          </div>
+          <button type="button" onclick="mCart++; document.getElementById(&#39;mobile-cart-badge&#39;).textContent=mCart;" class="w-full py-2 rounded-md bg-light-primary text-light-on-primary font-label text-label-md" data-bn="কার্টে যোগ" data-en="Add">কার্টে যোগ</button>
+        </article>
+
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-3 flex flex-col justify-between gap-2">
+          <div class="flex flex-col gap-2">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCHVTXwOtA4JyidHmd_lgid5kKcDvc2D3d-1sXSDrXi0GxAFNs4WS4Aj6sJ5JIStIJ8ddLrrVTI62PExKac9kevUSNUAZ6neGAnImjD2ygEEGZXMrjyJGdkLwrDF2KanStqhMentnJpSldCbcLisCRfA2TlvBo3LnZzZpIE9uOMwsp0TkNqSR4a4MVvvPWmsnkswK0aqvo0TAbhafCnRwd0H9XAZ2cY06F5Zx6YdMpEvvmYsh_F8w" alt="Soundcore Liberty 4 NC" class="w-full aspect-square object-cover rounded-md bg-light-surface-container-low" data-stitch-original-src="16b1ebff918692a5===../../images/prod_earbuds.jpg">
+            <h3 class="font-title text-label-lg text-light-on-surface">Soundcore Liberty 4</h3>
+            <span class="font-title text-title-md text-light-primary tabular-nums">৳ 7,250</span>
+          </div>
+          <button type="button" onclick="mCart++; document.getElementById(&#39;mobile-cart-badge&#39;).textContent=mCart;" class="w-full py-2 rounded-md bg-light-primary text-light-on-primary font-label text-label-md" data-bn="কার্টে যোগ" data-en="Add">কার্টে যোগ</button>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="fixed bottom-0 inset-x-0 z-30 bg-light-surface-container-lowest border-t border-light-outline-variant px-4 py-2 flex items-center justify-around" aria-label="Mobile Navigation">
+    <a href="../home-mobile/SmartGadgetHomeMobile.html" class="flex flex-col items-center gap-0.5 text-light-primary">
+      <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;">home</span>
+      <span class="font-label text-label-sm" data-bn="হোম" data-en="Home">হোম</span>
+    </a>
+    <a href="../catalog/ProductCatalog.html" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant">
+      <span class="material-symbols-outlined text-title-lg">grid_view</span>
+      <span class="font-label text-label-sm" data-bn="ক্যাটাগরি" data-en="Catalog">ক্যাটাগরি</span>
+    </a>
+    <a href="../product-detail/ProductDetail.html" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant">
+      <span class="material-symbols-outlined text-title-lg">bolt</span>
+      <span class="font-label text-label-sm" data-bn="ডিলস" data-en="Deals">ডিলস</span>
+    </a>
+    <a href="../cart-checkout/CartAndCheckout.html" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant">
+      <span class="material-symbols-outlined text-title-lg">shopping_bag</span>
+      <span class="font-label text-label-sm" data-bn="কার্ট" data-en="Cart">কার্ট</span>
+    </a>
+  </nav>
+
+  <script>
+    let mCart = 2;
+    let currentLang = 'bn';
+    try { currentLang = localStorage.getItem('sgbd_lang') || 'bn'; } catch (e) {}
+    function setLang(lang) {
+      currentLang = lang;
+      try { localStorage.setItem('sgbd_lang', lang); } catch (e) {}
+      document.documentElement.lang = lang;
+      document.querySelectorAll('[data-bn]').forEach(el => { el.textContent = el.getAttribute('data-' + lang); });
+      document.querySelectorAll('[data-bn-placeholder]').forEach(el => { el.placeholder = el.getAttribute('data-' + lang + '-placeholder'); });
+      const bnBtn = document.getElementById('btn-lang-bn');
+      const enBtn = document.getElementById('btn-lang-en');
+      if (lang === 'bn') {
+        bnBtn.className = 'px-2 py-0.5 rounded-full text-label-sm font-label bg-light-secondary text-light-on-secondary';
+        enBtn.className = 'px-2 py-0.5 rounded-full text-label-sm font-label text-light-on-primary';
+      } else {
+        enBtn.className = 'px-2 py-0.5 rounded-full text-label-sm font-label bg-light-secondary text-light-on-secondary';
+        bnBtn.className = 'px-2 py-0.5 rounded-full text-label-sm font-label text-light-on-primary';
+      }
+    }
+    setLang(currentLang);
+  </script>
+
+
+</body></html>

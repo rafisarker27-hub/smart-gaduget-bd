@@ -1,0 +1,32 @@
+{
+  "id": "/",
+  "name": "Smart Gadget BD — Gadgets & Tech Store",
+  "short_name": "SmartGadget",
+  "description": "Shop authentic smartphones, action cameras, earphones, iPhone back parts, and smartwatches across Bangladesh with fast delivery.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#00103e",
+  "background_color": "#f8f9ff",
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

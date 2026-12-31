@@ -1,0 +1,6 @@
+{
+  "name": "Smart Gadget BD",
+  "description": "Bilingual Bangla and English e-commerce storefront for authentic smartwatches, ANC earbuds, headphones, speakers, power banks, and GaN chargers in Bangladesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
